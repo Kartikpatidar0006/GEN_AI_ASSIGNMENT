@@ -109,5 +109,23 @@
     "database normalization",
     "Pythagoras theorem"
   ],
-  "source": "Written by student for this lab; instructor approval pending/obtained (edit)."
+  "source": "Self-authored beginner CS and mathematics study-tip pairs created specifically for ETMMGA304 Capstone by Kartik (Roll No. 2501940026).",
+  "permissions": "Original student-authored educational text for academic classroom evaluation; no copyrighted external corpus, scraped web text, or personal/PII data included. Instructor review required before student rollout.",
+  "split_summary": {
+    "train_count": 24,
+    "held_out_count": 10,
+    "exact_topic_overlap_count": 0,
+    "stem_overlap_note": "Exact topic overlap is 0. Training topic 'recursion basics' shares the root word 'recursion' with held-out topic 'recursion'; kept intact here to stay faithful to the trained study_tip_gpt2 checkpoint, and verified empirically not to cause memorization (held-out 'recursion' scored 0/2 relevance). Replace 'recursion basics' with 'conditional statements' in future zero-stem-overlap re-runs."
+  },
+  "training_settings": {
+    "base_model": "openai-community/gpt2",
+    "adapted_module": "transformer.h[-1] (final Transformer block only; all other parameters frozen)",
+    "prompt_format": "Topic: {topic}\\nStudy tip:",
+    "loss_masking": "Prompt tokens masked with -100 so loss applies only to tip tokens + eos_token",
+    "epochs": 5,
+    "learning_rate": 5e-05,
+    "optimizer": "AdamW",
+    "seed": 42,
+    "decoding_eval": "Greedy (do_sample=False, max_new_tokens=45)"
+  }
 }

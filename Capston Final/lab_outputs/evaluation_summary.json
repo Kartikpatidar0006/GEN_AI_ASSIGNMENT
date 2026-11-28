@@ -1,0 +1,26 @@
+{
+  "train_pairs": 24,
+  "held_out_topics": 10,
+  "epochs": 5,
+  "initial_loss": 4.5378,
+  "final_loss": 3.4784,
+  "base": {
+    "mean_relevance": 0.6,
+    "mean_readability": 0.3,
+    "mean_usefulness": 0,
+    "mean_total_out_of_6": 0.9
+  },
+  "adapted": {
+    "mean_relevance": 0.7,
+    "mean_readability": 1.5,
+    "mean_usefulness": 0.2,
+    "mean_total_out_of_6": 2.4
+  },
+  "delta_mean_total": 1.5,
+  "topic_outcomes": {
+    "adapted_better": 8,
+    "tied": 2,
+    "adapted_worse": 0
+  },
+  "checkpoint_verified": true
+}
